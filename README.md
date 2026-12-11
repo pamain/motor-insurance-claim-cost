@@ -1,6 +1,6 @@
 # Predicting Motor Insurance Claim Costs
 
-Author: Paul Macharia
+Author: Maina Macharia
 
 ## Business question
 
